@@ -13,7 +13,7 @@ export default function Home() {
     <main>
       <Hero />
       <Services onDiscuss={(s) => setService(s.fullName)} />
-      <Booking service={service} setService={setService} />
+      <Booking service={service} />
       <footer className="mx-auto max-w-6xl border-t border-paper/10 px-5 py-10 text-xs leading-relaxed text-sage">
         <img src="/nuo-logo-horizontal-white.svg" alt="Nuo Labs" width={150} height={27} className="mb-4 h-[27px] w-[150px]" />
         <p className="label mb-2 text-paper">A Collabo Digital company</p>

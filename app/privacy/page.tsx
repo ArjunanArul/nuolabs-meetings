@@ -32,15 +32,15 @@ export default function Privacy() {
 
         <section>
           <h2>What we collect</h2>
-          <p>When you book a consultation, we collect what you type into the form:</p>
+          <p>When you book a consultation, we collect what you type into the booking form:</p>
           <ul className="mt-3 flex flex-col gap-1.5">
-            <li>your name, company and (if you add them) designation and phone number</li>
-            <li>your work email address</li>
-            <li>the service you&apos;re interested in and the purpose of the meeting</li>
+            <li>your name and email address</li>
+            <li>any other details you add, such as your company, phone number and what you&apos;d like to discuss</li>
             <li>the date and time you pick</li>
           </ul>
           <p className="mt-3">
-            We don&apos;t ask you to sign in, and we don&apos;t use advertising or tracking cookies on this site.
+            We don&apos;t ask you to sign in, and we don&apos;t use advertising or tracking cookies on this site. The booking
+            widget is provided by Cal.com, which may use its own cookies to make booking work.
           </p>
         </section>
 
@@ -56,23 +56,23 @@ export default function Privacy() {
           <h2>Where it goes</h2>
           <ul className="flex flex-col gap-1.5">
             <li>
-              <strong>Google Calendar and Google Meet.</strong> Your booking is saved as an event in the Nuo Labs calendar with a
-              Meet link, and Google emails the invitation to you and to the Nuo Labs team members joining the call.
+              <strong>Cal.com</strong>, our scheduling service. Your booking details are sent to and stored by Cal.com, which
+              shows our open times and emails you the confirmation.
             </li>
             <li>
-              <strong>Vercel</strong>, which hosts this website and processes the form when you send it.
+              <strong>Google Calendar and Google Meet.</strong> Your booking is added as an event in the Nuo Labs calendar with a
+              Meet link for the call.
+            </li>
+            <li>
+              <strong>Vercel</strong>, which hosts this website.
             </li>
           </ul>
-          <p className="mt-3">
-            To show open times, the site checks when the Nuo Labs calendar is busy. It only reads and adds events on Nuo Labs&apos;
-            own calendar, never on yours, and it never accesses your Google account.
-          </p>
         </section>
 
         <section>
           <h2>How long we keep it</h2>
           <p>
-            Booking details stay in our calendar for as long as we need them to hold and follow up on the conversation. You can
+            Booking details stay in Cal.com and our calendar for as long as we need them to hold and follow up on the conversation. You can
             ask us to delete them at any time.
           </p>
         </section>

@@ -4,8 +4,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "google:auth": "node scripts/google-auth.mjs"
+    "start": "next start"
   },
   "dependencies": {
     "framer-motion": "^15.0.2",
