@@ -19,19 +19,6 @@ export default function Hero() {
         className="scan absolute inset-x-0 h-px"
         style={{ background: "linear-gradient(90deg, rgba(76,195,138,0), rgba(76,195,138,0.55), rgba(76,195,138,0))" }}
       />
-      {/* Official 3D glass mark — logo pack 08, recommended for hero visuals */}
-      <img
-        src="/nuo-glass-hero.webp"
-        alt=""
-        aria-hidden
-        width={1600}
-        height={653}
-        className="pointer-events-none absolute inset-x-0 top-20 w-full select-none mix-blend-lighten md:left-auto md:right-0 md:top-28 md:w-[52%]"
-        style={{
-          maskImage: "radial-gradient(ellipse 85% 72% at 50% 50%, #000 62%, transparent 100%)",
-          WebkitMaskImage: "radial-gradient(ellipse 85% 72% at 50% 50%, #000 62%, transparent 100%)",
-        }}
-      />
 
       <nav className="relative mx-auto flex h-16 w-full max-w-6xl items-center justify-between border-b border-paper/10 px-5">
         <img src="/nuo-logo-horizontal-white.svg" alt="Nuo Labs" width={150} height={27} className="h-[27px] w-[150px]" />
